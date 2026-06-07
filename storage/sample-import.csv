@@ -1,0 +1,6 @@
+name,email,phone
+Pam Beesly,pam.beesly@example.com,+1 212 555 0191
+Jim Halpert,jim.halpert@example.com,(212) 555-0192
+Dwight Schrute,not-an-email,555-0193
+,missing-name@example.com,555-0194
+Angela Martin,angela.martin@example.com,bad-phone-abc
